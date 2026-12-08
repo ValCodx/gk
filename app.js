@@ -876,19 +876,29 @@
     sidebarBackdrop.classList.add("hidden");
   }
 
-  function isMobileViewport() {
-    return window.innerWidth <= 900;
+  function getDeviceType() {
+    if (window.innerWidth <= 640) return "mobile";
+    if (window.innerWidth <= 1024) return "tablet";
+    return "desktop";
+  }
+
+  function isDrawerViewport() {
+    return window.innerWidth <= 1024;
+  }
+
+  function syncDeviceAttribute() {
+    document.documentElement.dataset.device = getDeviceType();
   }
 
   function syncMenuBtnState() {
-    const isShown = isMobileViewport()
+    const isShown = isDrawerViewport()
       ? sidebar.classList.contains("open")
       : !sidebar.classList.contains("collapsed");
     menuToggle.classList.toggle("active", isShown);
   }
 
   menuToggle.addEventListener("click", () => {
-    if (isMobileViewport()) {
+    if (isDrawerViewport()) {
       sidebar.classList.toggle("open");
       sidebarBackdrop.classList.toggle("hidden");
     } else {
@@ -903,7 +913,14 @@
     syncMenuBtnState();
   });
 
-  if (!isMobileViewport() && localStorage.getItem("gk_sidebar_collapsed") === "1") {
+  window.addEventListener("resize", () => {
+    syncDeviceAttribute();
+    if (!isDrawerViewport()) closeMobileSidebar();
+    syncMenuBtnState();
+  });
+
+  syncDeviceAttribute();
+  if (!isDrawerViewport() && localStorage.getItem("gk_sidebar_collapsed") === "1") {
     sidebar.classList.add("collapsed");
   }
   syncMenuBtnState();
