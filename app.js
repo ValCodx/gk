@@ -927,6 +927,51 @@
 
   homeBtn.addEventListener("click", openHome);
 
+  // Mobile 3-dot Menu
+  const mobileDotsBtn = document.getElementById("mobileDotsBtn");
+  const mobileDotsMenu = document.getElementById("mobileDotsMenu");
+  const mobChaptersBtn = document.getElementById("mobChaptersBtn");
+  const mobArcadeBtn = document.getElementById("mobArcadeBtn");
+  const mobTeacherBtn = document.getElementById("mobTeacherBtn");
+  const mobTeacherLabel = document.getElementById("mobTeacherLabel");
+  const mobContentsBtn = document.getElementById("mobContentsBtn");
+
+  function closeDotsMenu() {
+    mobileDotsMenu.classList.add("hidden");
+  }
+
+  mobileDotsBtn.addEventListener("click", (e) => {
+    e.stopPropagation();
+    mobileDotsMenu.classList.toggle("hidden");
+  });
+
+  document.addEventListener("click", (e) => {
+    if (!e.target.closest(".mobile-dots-wrap")) closeDotsMenu();
+  });
+
+  mobChaptersBtn.addEventListener("click", () => {
+    closeDotsMenu();
+    sidebar.classList.add("open");
+    sidebarBackdrop.classList.remove("hidden");
+  });
+
+  mobArcadeBtn.addEventListener("click", () => {
+    closeDotsMenu();
+    openArcadeModal();
+  });
+
+  mobTeacherBtn.addEventListener("click", () => {
+    teacherToggle.checked = !teacherToggle.checked;
+    teacherToggle.dispatchEvent(new Event("change"));
+    mobTeacherLabel.textContent = teacherToggle.checked ? "Switch to Student View" : "Switch to Teacher Mode";
+    closeDotsMenu();
+  });
+
+  mobContentsBtn.addEventListener("click", () => {
+    closeDotsMenu();
+    openPageModal("Book Contents", "Timeline-7 • Chapters 1–65 & Practice Challenges (Pages 5–80)", ["assets/pages/contents.jpg"]);
+  });
+
   saveExplored();
   openHome();
 })();

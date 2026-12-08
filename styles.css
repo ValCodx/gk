@@ -51,13 +51,14 @@ body {
 
 .animate-in { animation: fadeUp 0.28s cubic-bezier(0.22, 1, 0.36, 1) both; }
 
-/* Topbar — always 100% full-width edge-to-edge */
+/* Topbar — locked 100% full-width edge-to-edge on all devices */
 .topbar {
-  position: sticky;
+  position: fixed;
   top: 0;
-  z-index: 40;
-  width: 100%;
-  align-self: stretch;
+  left: 0;
+  right: 0;
+  z-index: 60;
+  width: 100vw;
   background: var(--yellow);
   border-bottom: 2.5px solid #000;
   padding: 10px 26px;
@@ -66,6 +67,41 @@ body {
   justify-content: space-between;
   gap: 16px;
 }
+
+.mobile-dots-wrap { display: none; position: relative; }
+
+.dots-dropdown {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  width: 230px;
+  background: #fff;
+  border: 2.5px solid #000;
+  border-radius: 12px;
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+  z-index: 90;
+}
+
+.dots-item {
+  width: 100%;
+  padding: 11px 14px;
+  border: none;
+  border-bottom: 1.5px solid #000;
+  background: #fff;
+  color: #000;
+  font-family: "Space Grotesk", inherit;
+  font-weight: 800;
+  font-size: 0.85rem;
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.dots-item:last-child { border-bottom: none; }
+.dots-item:hover { background: var(--lime); }
 
 .topbar-left { display: flex; align-items: center; gap: 10px; }
 .brand { display: flex; align-items: center; gap: 11px; cursor: pointer; }
@@ -248,6 +284,7 @@ body {
   max-width: 1460px;
   width: 100%;
   margin: 0 auto;
+  padding-top: 66px;
 }
 
 /* Sidebar (Right Side) */
@@ -1319,6 +1356,16 @@ body { padding: 20px; overflow-y: auto; background: var(--bg); }
     padding: 10px 14px;
     gap: 10px;
   }
+  .app-shell {
+    padding-top: 114px;
+  }
+  .desktop-actions {
+    display: none;
+  }
+  .mobile-dots-wrap {
+    display: block;
+    flex-shrink: 0;
+  }
   .topbar-left {
     flex: 1;
     min-width: 0;
@@ -1327,7 +1374,7 @@ body { padding: 20px; overflow-y: auto; background: var(--bg); }
     display: none;
   }
   .brand-title {
-    font-size: 0.95rem;
+    font-size: 1rem;
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
@@ -1336,15 +1383,6 @@ body { padding: 20px; overflow-y: auto; background: var(--bg); }
     order: 3;
     flex: 1 0 100%;
     max-width: 100%;
-  }
-  .topbar-actions {
-    gap: 6px;
-    flex-shrink: 0;
-  }
-  .mode-label-student,
-  .mode-label-teacher {
-    padding: 4px 8px;
-    font-size: 0.72rem;
   }
   .hero-banner {
     grid-template-columns: 1fr;
