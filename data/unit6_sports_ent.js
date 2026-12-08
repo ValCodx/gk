@@ -1,0 +1,211 @@
+window.GK_CHAPTERS = window.GK_CHAPTERS || [];
+
+window.GK_CHAPTERS.push(
+  {
+    id: 44,
+    unit: "Sports and Entertainment",
+    unitId: "sports",
+    title: "Water Sports",
+    pages: "56",
+    pageImages: ["assets/pages/p56.jpg"],
+    type: "identify",
+    intro: "Dive in! Identify these 9 exciting water sports from the pictures and descriptions.",
+    helpBox: ["Water Polo", "Water Gymnastics", "Water Surfing", "Swimming", "Kayaking", "Sailing", "Rowing", "Rafting", "Water Skiing"],
+    infoCorner: "Ralph Samuelson of Lake City, Minnesota is credited for inventing the sport of water skiing.",
+    teacherScript: "All 9 blanks on page 56 were empty in the book! Explain the fun difference between Kayaking (1 person, double-bladed paddle) and Rafting (a team in an inflatable raft on bumpy river rapids!).",
+    items: [
+      { q: "Picture 1: Team sport played in a pool where players throw a ball into the opponent's goal.", a: "Water Polo", icon: "🤽", page: 56, bookCheck: "Blank in book — filled in!", explain: "Like handball or football in a deep swimming pool—players tread water the whole game (7 players per team)!" },
+      { q: "Picture 2: Synchronised team acrobatics and dance performed in a swimming pool.", a: "Water Gymnastics", icon: "🤸", page: 56, bookCheck: "Blank in book — filled in!", explain: "Also called Artistic / Synchronised Swimming—athletes do flips and lifts to music while holding their breath!" },
+      { q: "Picture 3: Riding ocean waves while standing on a surfboard.", a: "Water Surfing", icon: "🏄", page: 56, bookCheck: "Blank in book — filled in!", explain: "Athletes balance on a board and ride the curling face of an ocean wave." },
+      { q: "Picture 4: Racing across a pool using strokes like freestyle, backstroke, or butterfly.", a: "Swimming", icon: "🏊", page: 56, bookCheck: "Blank in book — filled in!", explain: "One of the oldest Olympic sports and an essential life skill!" },
+      { q: "Picture 5: Paddling a narrow, pointed boat using a double-bladed paddle.", a: "Kayaking", icon: "🛶", page: 56, bookCheck: "Blank in book — filled in!", explain: "In kayaking, you sit facing forward and dip your paddle left-right-left-right." },
+      { q: "Picture 6: Steering a boat powered by wind catching in large sails.", a: "Sailing", icon: "⛵", page: 56, bookCheck: "Blank in book — filled in!", explain: "Sailors angle the sails to catch the wind and glide across lakes or oceans." },
+      { q: "Picture 7: Propelling a narrow racing shell backwards using oars.", a: "Rowing", icon: "🚣", page: 56, bookCheck: "Blank in book — filled in!", explain: "Rowers sit facing backwards and pull long oars fixed to the boat—very popular at the Olympics!" },
+      { q: "Picture 8: Navigating fast, foamy river rapids in an inflatable raft with a team.", a: "Rafting", icon: "🌊", page: 56, bookCheck: "Blank in book — filled in!", explain: "Whitewater rafting is famous in Rishikesh on the Ganga River in India!" },
+      { q: "Picture 9: Gliding across water on skis while holding a rope towed by a speedboat.", a: "Water Skiing", icon: "🎿", page: 56, bookCheck: "Blank in book — filled in!", explain: "Invented in 1922 by 18-year-old Ralph Samuelson on wooden planks!" }
+    ]
+  },
+  {
+    id: 45,
+    unit: "Sports and Entertainment",
+    unitId: "sports",
+    title: "Films and their Inspiration",
+    pages: "57",
+    pageImages: ["assets/pages/p57.jpg"],
+    type: "identify",
+    intro: "Many famous Hindi movies were adapted from brilliant Indian novels and stories! Match each author to the film.",
+    helpBox: ["2 States", "The Blue Umbrella", "Pinjar", "Guide", "Shatranj Ke Khiladi", "Sahib Bibi Aur Ghulam", "Rudali", "Parineeta"],
+    teacherScript: "CRITICAL CHECK: In the book on page 57, Q3 through Q8 were ALL written in the WRONG order! Use this corrected list in class so kids learn the true author-movie pairs!",
+    items: [
+      { q: "Author: R. K. Narayan", a: "Guide", icon: "🎬", page: 57, explain: "Starring Dev Anand and Waheeda Rehman, based on R.K. Narayan's Sahitya Akademi-winning novel 'The Guide'!" },
+      { q: "Author: Ruskin Bond", a: "The Blue Umbrella", icon: "☂️", page: 57, explain: "Directed by Vishal Bhardwaj, this sweet film is based on Ruskin Bond's story set in Himachal Pradesh." },
+      { q: "Author: Sarat Chandra Chattopadhyay", a: "Parineeta", icon: "🎞️", page: 57, bookCheck: "Book had 'Rudali' (WRONG!). Correct: Parineeta.", explain: "Sarat Chandra wrote the classic Bengali novella 'Parineeta' (and 'Devdas' too!)." },
+      { q: "Author: Amrita Pritam", a: "Pinjar", icon: "📜", page: 57, bookCheck: "Book had 'Sahib aur Ghulam' (WRONG!). Correct: Pinjar.", explain: "Based on Amrita Pritam's moving Punjabi novel 'Pinjar' set during the 1947 Partition." },
+      { q: "Author: Chetan Bhagat", a: "2 States", icon: "💍", page: 57, bookCheck: "Book had 'Shatranj Ke Khilari' (WRONG!). Correct: 2 States.", explain: "Chetan Bhagat's bestselling novel '2 States' inspired the hit film starring Arjun Kapoor & Alia Bhatt (and '3 Idiots' was based on his 'Five Point Someone'!)." },
+      { q: "Author: Mahasweta Devi", a: "Rudali", icon: "🎭", page: 57, bookCheck: "Book had 'Parineeta' (WRONG!). Correct: Rudali.", explain: "Based on Mahasweta Devi's powerful Bengali short story set in Rajasthan." },
+      { q: "Author: Prem Chand", a: "Shatranj Ke Khiladi", icon: "♟️", page: 57, bookCheck: "Book had '2 States' (WRONG!). Correct: Shatranj Ke Khiladi.", explain: "Munshi Premchand wrote the famous story 'Shatranj Ke Khiladi' (The Chess Players), directed into a film by Satyajit Ray!" },
+      { q: "Author: Bimal Mitra", a: "Sahib Bibi Aur Ghulam", icon: "🏛️", page: 57, bookCheck: "Book had 'Pinjar' (WRONG!). Correct: Sahib Bibi Aur Ghulam.", explain: "Based on Bimal Mitra's classic Bengali novel 'Saheb Bibi Golam'." }
+    ]
+  },
+  {
+    id: 46,
+    unit: "Sports and Entertainment",
+    unitId: "sports",
+    title: "Sports Museums",
+    pages: "58",
+    pageImages: ["assets/pages/p58.jpg"],
+    type: "facts",
+    intro: "Step inside the world's greatest sports museums—where historic trophies, jerseys, and racing cars are preserved!",
+    infoCorner: "Indian Govt. is establishing the National Sports Museum at J.L. Nehru Stadium, New Delhi, showcasing India's sporting achievements and traditional sports.",
+    teacherScript: "Ask students: 'If you visited a sports museum, whose jersey or bat would you want to see?' (Sachin's bat, Neeraj Chopra's javelin, Dhoni's gloves!)",
+    items: [
+      { q: "World Rugby Museum (Twickenham, UK)", a: "25,000+ historic rugby objects", icon: "🏉", page: 58, explain: "Houses match-worn jerseys, boots, trophies, and photos spanning over 100 years of rugby history." },
+      { q: "Donington Grand Prix Exhibition (UK)", a: "World's largest collection of Grand Prix racing cars", icon: "🏎️", page: 58, explain: "Spans four halls with 140+ iconic Formula 1 and Grand Prix racing cars!" },
+      { q: "Naismith Memorial Basketball Hall of Fame (USA)", a: "Honours basketball's greatest legends", icon: "🏀", page: 58, explain: "Named after James Naismith (who invented basketball in 1891!), celebrating 436+ players, coaches, and teams." },
+      { q: "British Golf Museum (St Andrews, Scotland)", a: "History of golf from the 15th century", icon: "⛳", page: 58, explain: "Located at the 'Home of Golf' in St Andrews, tracing golf from wooden clubs in the 1400s to today." }
+    ]
+  },
+  {
+    id: 47,
+    unit: "Sports and Entertainment",
+    unitId: "sports",
+    title: "Sports Quiz",
+    pages: "59-60",
+    pageImages: ["assets/pages/p59.jpg", "assets/pages/p60.jpg"],
+    type: "mcq",
+    intro: "22 rapid-fire sports questions covering Olympics, Cricket, Hockey, Badminton, and Indian champions!",
+    teacherScript: "Great chapter for a classroom team quiz! Split the class into 2 teams and run these 22 questions.",
+    items: [
+      { q: "Who was the flag bearer of India at Paris Olympics 2024?", options: ["PV Sindhu & Sharath Kamal", "Yogeshwar Dutt", "Abhinav Bindra"], correctIndex: 0, a: "PV Sindhu & Sharath Kamal", icon: "🇮🇳", page: 59, explain: "Badminton star PV Sindhu and table tennis legend Sharath Kamal led India's contingent at the Paris 2024 Opening Ceremony!" },
+      { q: "Where is Roop Singh Stadium located?", options: ["Gwalior", "Indore", "Bhopal"], correctIndex: 0, a: "Gwalior", icon: "🏏", page: 59, explain: "Located in Gwalior (MP) and named after hockey great Roop Singh (brother of Dhyan Chand)—here Sachin Tendulkar scored the first men's ODI 200*!" },
+      { q: "In which year was Sachin Tendulkar given the Arjuna Award?", options: ["1990", "1994", "1997"], correctIndex: 1, a: "1994", icon: "🏆", page: 59, explain: "Sachin received the Arjuna Award in 1994, Khel Ratna in 1997–98, and Bharat Ratna in 2014." },
+      { q: "Who was the first women hockey player from Jharkhand to play in Olympics?", options: ["Asunta Lakra", "Nikki Pradhan", "Savitri Purthi"], correctIndex: 1, a: "Nikki Pradhan", icon: "🏑", page: 59, explain: "Nikki Pradhan made history at the 2016 Rio Olympics as the first woman hockey Olympian from Jharkhand." },
+      { q: "Who was the captain of Indian Women's Hockey team for Tokyo Olympics 2020?", options: ["Deepika", "Rani Rampal", "Sushila Chanu"], correctIndex: 1, a: "Rani Rampal", icon: "🏑", page: 59, explain: "Under Rani Rampal's captaincy, India reached the Olympic semi-finals for the first time ever!" },
+      { q: "Which country topped the medal tally in 2018 Commonwealth Games?", options: ["Australia", "England", "Canada"], correctIndex: 0, a: "Australia", icon: "🥇", page: 59, explain: "Host nation Australia topped the 2018 Gold Coast Commonwealth Games with 198 medals (80 gold)." },
+      { q: "How many players are there in a water polo team?", options: ["5", "6", "7"], correctIndex: 2, a: "7", icon: "🤽", page: 59, explain: "6 field players + 1 goalkeeper = 7 players in the pool per team!" },
+      { q: "Aanchal Thakur won India's first ever International medal in which of these sports?", options: ["Long jump", "Wrestling", "Skiing"], correctIndex: 2, a: "Skiing", icon: "⛷️", page: 59, explain: "In 2018, Aanchal Thakur from Manali won bronze in Alpine Skiing in Turkey—India's first international skiing medal!" },
+      { q: "Sudirman Cup is a biennial International mixed team championship of which sports?", options: ["Table Tennis", "Squash", "Badminton"], correctIndex: 2, a: "Badminton", icon: "🏸", page: 59, explain: "Named after Indonesian badminton legend Dick Sudirman, played every 2 years." },
+      { q: "Who amongst the following is the Indian player to make fastest century in T20?", options: ["Rohit Sharma", "Rishabh Pant", "Yusuf Pathan"], correctIndex: 0, a: "Rohit Sharma", icon: "🏏", page: 59, explain: "Rohit Sharma smashed a 35-ball T20I century against Sri Lanka in 2017 (later matched in domestic/global lists, he remains the iconic answer here!)." },
+      { q: "The first Rajiv Gandhi Khel Ratna Award was given to whom?", options: ["Viswanathan Anand", "Geet Sethi", "Sachin Tendulkar"], correctIndex: 0, a: "Viswanathan Anand", icon: "♟️", page: 60, explain: "Chess Grandmaster Viswanathan Anand received the very first Khel Ratna Award in 1991–92 (now called Major Dhyan Chand Khel Ratna Award)." },
+      { q: "The player awarded with Arjuna Award, Dronacharya Award, Khel Ratna and Padma Bhushan is:", options: ["Sachin Tendulkar", "Prakash Padukone", "Pullela Gopichand"], correctIndex: 2, a: "Pullela Gopichand", icon: "🏸", page: 60, explain: "Badminton champion and super-coach Pullela Gopichand trained Olympic medallists Saina Nehwal and PV Sindhu!" },
+      { q: "The FIFA Football World Cup in 2026 will be organised in:", options: ["Canada-Mexico-USA", "Qatar", "Brazil"], correctIndex: 0, a: "Canada-Mexico-USA", icon: "⚽", page: 60, explain: "For the first time, 48 teams will play across 3 host countries: Canada, Mexico, and the USA!" },
+      { q: "'Dunk Shot' is related to which game?", options: ["Football", "Softball", "Basketball"], correctIndex: 2, a: "Basketball", icon: "🏀", page: 60, explain: "A slam dunk is when a player jumps high and slams the ball directly down through the hoop!" },
+      { q: "Who became India's first woman to join the International Olympics Committee (IOC)?", options: ["P. T. Usha", "Preity Zinta", "Nita Ambani"], correctIndex: 2, a: "Nita Ambani", icon: "🏅", page: 60, explain: "Nita Ambani was elected as an individual IOC member in 2016." },
+      { q: "How many events took place in Paris Olympic Games, 2024?", options: ["339", "306", "329"], correctIndex: 2, a: "329", icon: "🏟️", page: 60, explain: "The Paris 2024 Olympics featured 329 medal events across 32 sports!" },
+      { q: "Who became the first cricketer to win three top ICC honours in the same year?", options: ["Sachin Tendulkar", "M. S. Dhoni", "Virat Kohli"], correctIndex: 2, a: "Virat Kohli", icon: "🏏", page: 60, explain: "In 2018, Virat Kohli swept ICC Cricketer, Test Player, and ODI Player of the Year!" },
+      { q: "'Libero' term is associated with the game of:", options: ["Badminton", "Tennis", "Volleyball"], correctIndex: 2, a: "Volleyball", icon: "🏐", page: 60, explain: "The Libero is a specialised defensive player in volleyball who wears a different-coloured jersey!" },
+      { q: "'Ace Against Odds' is an autobiography of which sportsperson?", options: ["Viswanathan Anand", "Sania Mirza", "Abhinav Bindra"], correctIndex: 1, a: "Sania Mirza", icon: "🎾", page: 60, explain: "Written by Indian tennis star Sania Mirza with her father Imran Mirza." },
+      { q: "Mary Kom has been made brand ambassador of which of the following?", options: ["Swachh Bharat", "BSNL", "Beti Bachao Beti Padhao"], correctIndex: 1, a: "BSNL", icon: "🥊", page: 60, explain: "Six-time world boxing champion MC Mary Kom became the brand ambassador of BSNL." },
+      { q: "Bonus line is marked in which of the following sports?", options: ["Rugby", "Kho-Kho", "Kabaddi"], correctIndex: 2, a: "Kabaddi", icon: "🤼", page: 60, explain: "In Kabaddi, a raider scores a bonus point by crossing the bonus line while 6 or 7 defenders are on court!" },
+      { q: "First Indian Woman Olympics Medal winner is:", options: ["Saina Nehwal", "M. C. Mary Kom", "Karnam Malleshwari"], correctIndex: 2, a: "Karnam Malleshwari", icon: "🏋️‍♀️", page: 60, explain: "Weightlifter Karnam Malleshwari won Bronze at the 2000 Sydney Olympics—inspiring generations of Indian girls!" }
+    ]
+  },
+  {
+    id: 48,
+    unit: "Sports and Entertainment",
+    unitId: "sports",
+    title: "Classical Singers",
+    pages: "61",
+    pageImages: ["assets/pages/p61.jpg"],
+    type: "identify",
+    intro: "India's classical music—both Hindustani (North) and Carnatic (South)—is treasured worldwide. Meet these legends!",
+    helpBox: ["Dr. Balamurali Krishna", "Pt. Shiv Kumar Sharma", "Pt. Bhimsen Joshi", "Kumar Gandharva", "Begum Akhtar"],
+    teacherScript: "Point out Q2: Pandit Shiv Kumar Sharma (missed 'Sharma' in the book's handwriting) made the Kashmiri folk instrument 'Santoor' famous on classical stages!",
+    items: [
+      { q: "Hindustani classical singer of dadra, thumri and ghazals, called 'Mallika-e-Ghazal' (Queen of Ghazals).", a: "Begum Akhtar", icon: "🎤", page: 61, explain: "Begum Akhtar's soulful voice made ghazals and thumris loved in every Indian household." },
+      { q: "Indian classical musician and renowned 'Santoor' player, awarded the Padma Vibhushan.", a: "Pt. Shiv Kumar Sharma", icon: "🎶", page: 61, bookCheck: "Book missed 'Sharma' (wrote 'Pt. Shivkumar').", explain: "He turned the 100-string Santoor from a regional Kashmiri folk instrument into a world-famous concert instrument!" },
+      { q: "Hindustani classical vocalist from Karnataka famous for khayal and devotional music; received Bharat Ratna in 2009.", a: "Pt. Bhimsen Joshi", icon: "🎵", page: 61, explain: "Famous for his powerful voice and iconic 'Mile Sur Mera Tumhara' rendition!" },
+      { q: "Indian classical singer known for his unique vocal style; awarded Padma Vibhushan in 1990.", a: "Kumar Gandharva", icon: "🎼", page: 61, bookCheck: "Book had spelling 'Gandharwa'.", explain: "He blended classical ragas with folk songs of Malwa (Madhya Pradesh) and Sant Kabir's bhajans!" },
+      { q: "Carnatic vocalist, multi-instrumentalist, playback singer, and composer awarded the Padma Vibhushan.", a: "Dr. Balamurali Krishna", icon: "🎻", page: 61, explain: "A child prodigy who gave his first full concert at age 8 and composed over 400 pieces in Carnatic music!" }
+    ]
+  },
+  {
+    id: 49,
+    unit: "Sports and Entertainment",
+    unitId: "sports",
+    title: "Some Divergent Sports",
+    pages: "62",
+    pageImages: ["assets/pages/p62.jpg"],
+    type: "identify",
+    intro: "From roller coasters to scuba diving and dodgeball, discover the cool stories behind these thrilling activities!",
+    helpBox: ["Dodgeball", "Skateboarding", "Trampoline", "Rope Climbing", "Roller Coaster", "Scuba Diving Gear", "Snowmobile"],
+    infoCorner: "A sheep, a rooster and a duck were the first passengers in 1783 in a hot air balloon.",
+    teacherScript: "Check spelling on Q2 (Trampoline, book had 'Trpoline') and Q3 (Scuba Diving Gear).",
+    items: [
+      { q: "A popular amusement ride developed for amusement parks and modern theme parks.", a: "Roller Coaster", icon: "🎢", page: 62, explain: "Uses gravity and momentum to zoom riders up and down loops and steep drops!" },
+      { q: "George Nissen loved bouncing so much that he made the first of these from the metal frame of his own bed.", a: "Trampoline", icon: "🤸", page: 62, bookCheck: "Book had 'Trpoline'. Correct: Trampoline.", explain: "In 1936, gymnast George Nissen stretched canvas over a steel bed frame with inner-tube springs!" },
+      { q: "Device for undersea adventure; Frenchmen invented it during WWII to help weaken German forces.", a: "Scuba Diving Gear", icon: "🤿", page: 62, bookCheck: "Book wrote 'Scuba diving' (omitted 'Gear').", explain: "SCUBA stands for Self-Contained Underwater Breathing Apparatus—co-invented by Jacques Cousteau and Émile Gagnan!" },
+      { q: "An action sport which involves riding and performing tricks using a skateboard.", a: "Skateboarding", icon: "🛹", page: 62, explain: "Started by surfers in California in the 1950s who wanted to 'surf' on concrete streets—now an Olympic sport!" },
+      { q: "Sport where the objective is to climb a suspended vertical rope using only hands and arms.", a: "Rope Climbing", icon: "🧗", page: 62, explain: "Requires tremendous upper-body and grip strength—it used to be an Olympic gymnastics event!" },
+      { q: "Game where players try to hit opposing team members with thrown balls and avoid being hit themselves.", a: "Dodgeball", icon: "🔴", page: 62, explain: "Fast-paced team game requiring quick reflexes, dodging, and catching!" },
+      { q: "Winter vehicle created by Armand Bombardier by rigging an aeroplane propeller to a car motor on a sleigh.", a: "Snowmobile", icon: "🛷", page: 62, explain: "Built in snowy Canada so people could travel quickly over deep winter snow." }
+    ]
+  },
+  {
+    id: 50,
+    unit: "Sports and Entertainment",
+    unitId: "sports",
+    title: "Rhythm and Beats",
+    pages: "63",
+    pageImages: ["assets/pages/p63.jpg"],
+    type: "identify",
+    intro: "India's folk dances burst with colour, energy, and regional culture! Match each picture to its dance & state.",
+    helpBox: ["Bihu/Assam", "Mayilattam/Kerala & Tamil Nadu", "Ghoomar/Rajasthan", "Bhangra/Punjab", "Kalbelia/Rajasthan", "Padayani/Kerala", "Dumhal/Jammu & Kashmir", "Singhi Chham/Sikkim", "Chhau/Jharkhand & Odisha"],
+    teacherScript: "CRITICAL CHECK: In the book on page 63, Pictures #1, #6, #7, and #8 were labelled WRONG! Check the peacock feathers (#7 = Mayilattam), furry snow lions (#6 = Singhi Chham), giant painted masks (#8 = Padayani), and ornate headpieces (#1 = Chhau).",
+    items: [
+      { q: "Picture 1 (Dancers wearing large ornate tribal/martial headpieces and masks)", a: "Chhau / Jharkhand & Odisha", icon: "🎭", page: 63, bookCheck: "Book wrote 'Maliyatton / Kerala' (WRONG!). Correct: Chhau / Jharkhand & Odisha.", explain: "Chhau is a semi-classical martial folk dance from Jharkhand, Odisha, and West Bengal, famous for dramatic masks and leaps!" },
+      { q: "Picture 2 (Women twirling gracefully in colourful Rajasthani ghagras)", a: "Ghoomar / Rajasthan", icon: "💃", page: 63, explain: "Traditional Rajasthani women's dance featuring graceful spinning ('ghoomna') in wide, colourful skirts." },
+      { q: "Picture 3 (Men in bright kurtas and turbans dancing energetically to dhol beats)", a: "Bhangra / Punjab", icon: "🥁", page: 63, explain: "Energetic harvest dance from Punjab celebrated during Baisakhi and weddings worldwide!" },
+      { q: "Picture 4 (Women in black mirror-worked swirling skirts imitating a serpent)", a: "Kalbelia / Rajasthan", icon: "🐍", page: 63, explain: "Performed by the Kalbelia community of Rajasthan—recognised by UNESCO as Intangible Cultural Heritage!" },
+      { q: "Picture 5 (Men and women in white/red Assamese attire dancing together)", a: "Bihu / Assam", icon: "🌺", page: 63, explain: "Joyful folk dance of Assam performed during Rongali Bihu (Assamese New Year) in April." },
+      { q: "Picture 6 (Performers in fluffy white furry snow-lion costumes)", a: "Singhi Chham / Sikkim", icon: "🦁", page: 63, bookCheck: "Book wrote 'Chhau / Jharkhand' (WRONG!). Correct: Singhi Chham / Sikkim.", explain: "A masked dance of Sikkim where dancers dress as the mythical snow lion, symbolising the Himalayas!" },
+      { q: "Picture 7 (Dancers dressed with fanned peacock feathers)", a: "Mayilattam / Kerala & Tamil Nadu", icon: "🦚", page: 63, bookCheck: "Book wrote 'Padayani / Kerala' (WRONG!). Correct: Mayilattam / Kerala & Tamil Nadu.", explain: "'Mayil' means peacock in Tamil/Malayalam! Dancers wear peacock costumes and imitate a dancing peacock." },
+      { q: "Picture 8 (Performers holding giant painted triangular/arched kolam masks)", a: "Padayani / Kerala", icon: "👺", page: 63, bookCheck: "Book wrote 'Singhi Chham / Sikkim' (WRONG!). Correct: Padayani / Kerala.", explain: "Traditional temple ritual art of Kerala featuring huge painted palm-leaf masks (kolams) and drum beats." },
+      { q: "Picture 9 (Men in colourful robes and tall conical caps)", a: "Dumhal / Jammu & Kashmir", icon: "🧣", page: 63, explain: "Performed by men of the Wattal tribe in Kashmir wearing long robes and tall beaded conical hats." }
+    ]
+  },
+  {
+    id: 51,
+    unit: "Sports and Entertainment",
+    unitId: "sports",
+    title: "Sports Festivals",
+    pages: "64",
+    pageImages: ["assets/pages/p64.jpg"],
+    type: "identify",
+    intro: "After the Olympics, the Commonwealth Games and Asian Games bring nations together in friendship and competition!",
+    teacherScript: "Update Q1 of Asian Games for students: the book had '51' written in pencil (old/incorrect), whereas India won a historic 107 medals at the 2022/2023 Hangzhou Asian Games (and 70 in 2018)!",
+    items: [
+      { q: "Commonwealth: Who became the first athlete to win a gold medal for India in the Commonwealth Games?", a: "Milkha Singh", icon: "🏃", page: 64, bookCheck: "Book had 'Milka Singh'. Correct: Milkha Singh.", explain: "'The Flying Sikh' Milkha Singh won India's first Commonwealth gold in the 440 yards race at Cardiff in 1958!" },
+      { q: "Commonwealth: Which country hosted the First Commonwealth Games (1930)?", a: "Canada", icon: "🇨🇦", page: 64, explain: "Held in Hamilton, Canada in 1930 (then called the British Empire Games)." },
+      { q: "Commonwealth: Which country hosted the Second Commonwealth Games (1934)?", a: "England", icon: "🏴󠁧󠁢󠁥󠁮󠁧󠁿", page: 64, explain: "Held in London, England in 1934." },
+      { q: "Commonwealth: The Commonwealth Games normally take place at an interval of ________ years.", a: "Four", icon: "📅", page: 64, explain: "Held every 4 years, in between Olympic years!" },
+      { q: "Asian Games: Number of medals won by India in the last Asian Games (Hangzhou 2022/23)?", a: "107 medals (28 Gold, 38 Silver, 41 Bronze)", icon: "🏅", page: 64, bookCheck: "Book had '51' written (outdated/incorrect). Updated to India's record 107 medals!", explain: "India crossed 100 medals for the first time ever in Hangzhou, China—with the slogan 'Iss Baar Sau Paar'!" },
+      { q: "Asian Games: Which country hosted the first Asian Games (1951)?", a: "India", icon: "🇮🇳", page: 64, explain: "Hosted in New Delhi in March 1951 at the initiative of PM Jawaharlal Nehru!" },
+      { q: "Asian Games: Which country hosted the last Asian Games (2022/23)?", a: "China", icon: "🇨🇳", page: 64, explain: "Hosted in Hangzhou, China (postponed from 2022 to Sept–Oct 2023)." },
+      { q: "Asian Games: What was the motto of the first Asian Games?", a: "Play the Game, in the Spirit of the Game", icon: "🤝", page: 64, explain: "Given by Jawaharlal Nehru to promote sportsmanship and Asian unity (official Asian Games motto is also 'Ever Onward')." }
+    ]
+  },
+  {
+    id: 52,
+    unit: "Sports and Entertainment",
+    unitId: "sports",
+    title: "The Oscars",
+    pages: "65",
+    pageImages: ["assets/pages/p65.jpg"],
+    type: "identify",
+    intro: "Lights, camera, action! Discover India's proud moments and world records at the Academy Awards (Oscars).",
+    teacherScript: "Fix Q4 from the book: the book had 'twenty four' written for the first Oscars—the correct year is 1929! Also mention India's recent Oscar wins like 'Naatu Naatu' (RRR) & 'The Elephant Whisperers' (2023) to excite students!",
+    items: [
+      { q: "The Oscar Awards are given by ________ of America.", a: "Academy of Motion Picture Arts and Sciences", icon: "🏆", page: 65, explain: "Presented annually in Los Angeles, California, to honour excellence in cinema." },
+      { q: "The first Indian film shortlisted for the final round of Oscar Award was ________.", a: "Mother India", icon: "🎬", page: 65, explain: "Directed by Mehboob Khan (1957), 'Mother India' lost Best Foreign Language Film by just 1 vote!" },
+      { q: "Green Oscar is given in the field of ________.", a: "Nature conservation", icon: "🌿", page: 65, explain: "The Whitley Awards (and Wildscreen Panda Awards) are nicknamed 'Green Oscars' for protecting wildlife and nature." },
+      { q: "The first Academy Awards were held in the year ________.", a: "1929", icon: "📅", page: 65, bookCheck: "Book had 'twenty four' (WRONG!). Correct: 1929.", explain: "The very first Oscars ceremony took place on 16 May 1929 at the Hollywood Roosevelt Hotel." },
+      { q: "The Oscar Awards are also known as ________.", a: "Academy Awards of Merit", icon: "⭐", page: 65, explain: "The golden statuette's official name is the Academy Award of Merit." },
+      { q: "Another Indian film which reached the final round of Oscars was ________, acted by Aamir Khan and directed by ________.", a: "Lagaan, Ashutosh Gowariker", icon: "🏏", page: 65, bookCheck: "Book had 'Lagan'. Correct: Lagaan.", explain: "Nominated in 2002 for Best Foreign Language Film—about Indian villagers beating British officers in cricket!" },
+      { q: "Indian film director ________ was awarded an Oscar for lifetime achievement in 1992.", a: "Satyajit Ray", icon: "🎥", page: 65, bookCheck: "Book had 'Satyaji Ray'.", explain: "Legendary Bengali filmmaker Satyajit Ray ('Pather Panchali') received an Honorary Oscar in 1992." },
+      { q: "________, ________ and ________ are the three films which made the record of winning 11 Oscars each.", a: "Ben-Hur, Titanic, The Lord of the Rings: The Return of the King", icon: "🥇", page: 65, explain: "All three epic films tied for the all-time record of 11 Academy Awards!" },
+      { q: "________ was the first Indian who won an Oscar Award for costume-designing in the film 'Gandhi'.", a: "Bhanu Athaiya", icon: "👗", page: 65, explain: "In 1983, Bhanu Athaiya became India's very first Oscar winner for designing the costumes of 'Gandhi'!" },
+      { q: "In the history of Oscar Awards, ________ won the Awards in all categories in which it was nominated.", a: "The Lord of the Rings: The Return of the King", icon: "💍", page: 65, explain: "It swept all 11 out of 11 nominations at the 2004 Oscars—a 100% clean sweep!" }
+    ]
+  }
+);

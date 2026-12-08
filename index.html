@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Timeline-7 • Interactive GK Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&family=Space+Grotesk:wght@600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Navigation Bar -->
+  <header class="topbar">
+    <div class="topbar-left">
+      <div class="brand" id="homeBtn" role="button" tabindex="0">
+        <div class="brand-badge" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>
+            <path d="M9 7h6"/><path d="M9 11h4"/>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-title">Timeline-7 GK Studio</div>
+          <div class="brand-sub">Class 7 Interactive Guide • Pages 5–80</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="topbar-search">
+      <svg class="search-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <input id="searchInput" type="search" placeholder="Search chapter, topic, or page no. (e.g. 24, Birds, Raman)..." autocomplete="off" />
+      <div id="searchResults" class="search-dropdown hidden"></div>
+    </div>
+
+    <div class="topbar-actions">
+      <button id="arcadeBtn" class="pill-btn arcade-btn" title="Play Fun GK Quiz">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+        <span class="hide-sm">Quiz &amp; Fun</span>
+      </button>
+      <label class="mode-switch" title="Switch between Student View and Teacher Mode">
+        <input type="checkbox" id="teacherModeToggle" />
+        <span class="mode-track">
+          <span class="mode-label-student">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            Student
+          </span>
+          <span class="mode-label-teacher">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M7 20h10"/><path d="M12 16v4"/></svg>
+            Teacher
+          </span>
+        </span>
+      </label>
+      <button id="menuToggle" class="icon-btn menu-toggle-btn" aria-label="Toggle chapter list" title="Show / Hide Chapter List">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="app-shell">
+    <!-- Main Content Workspace -->
+    <main id="mainContent" class="main-content"></main>
+
+    <!-- Backdrop for mobile drawer -->
+    <div id="sidebarBackdrop" class="sidebar-backdrop hidden"></div>
+
+    <!-- Right Sidebar Chapter Selector -->
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-header">
+        <div class="sidebar-title">Book Chapters</div>
+        <div id="progressPill" class="progress-pill">0 / 67 explored</div>
+      </div>
+      <div class="sidebar-contents-btn-wrap">
+        <button id="viewContentsBtn" class="contents-btn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+          <span>View Book Contents Page</span>
+        </button>
+      </div>
+      <nav id="chapterNav" class="chapter-nav" aria-label="Chapters"></nav>
+    </aside>
+  </div>
+
+  <!-- Image & Book Page Lightbox Modal -->
+  <div id="pageModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" id="modalCloseBackdrop"></div>
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h3 id="modalTitle">Book Page</h3>
+          <p id="modalSubtitle" class="modal-sub">Full-view image</p>
+        </div>
+        <div class="modal-controls">
+          <button id="flipBookImgBtn" class="pill-btn flip-book-btn hidden" title="Show original book image for 5 seconds">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            <span>Flip to Book Image (5s)</span>
+          </button>
+          <button id="zoomOutBtn" class="icon-btn" title="Zoom Out" aria-label="Zoom Out">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          </button>
+          <button id="zoomResetBtn" class="icon-btn" title="Fit to Screen" aria-label="Fit to Screen">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+          </button>
+          <button id="zoomInBtn" class="icon-btn" title="Zoom In" aria-label="Zoom In">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          </button>
+          <button id="modalCloseBtn" class="icon-btn close-btn" title="Close" aria-label="Close">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="modalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Interactive Quiz & Fun Arcade Modal -->
+  <div id="arcadeModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" id="arcadeCloseBackdrop"></div>
+    <div class="modal-card arcade-card">
+      <div class="modal-header">
+        <div class="modal-title-row">
+          <span class="modal-icon-badge">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+          </span>
+          <div>
+            <h3>GK Quiz &amp; Fun Arena</h3>
+            <p class="modal-sub">Pick any unit or play a mixed Class 7 challenge</p>
+          </div>
+        </div>
+        <button id="arcadeCloseBtn" class="icon-btn close-btn" title="Close" aria-label="Close">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div id="arcadeBody" class="arcade-body"></div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <span class="footer-dot"></span>
+        <span>Timeline-7 Interactive GK Companion • Class 7 Visual Edition</span>
+      </div>
+      <div class="footer-credit">made by ~ <strong>Tejas M.</strong></div>
+    </div>
+  </footer>
+
+  <!-- Data Modules (work offline via file:// and HTTP) -->
+  <script src="data/image_map.js"></script>
+  <script src="data/svg_diagrams.js"></script>
+  <script src="data/unit1_plants_animals.js"></script>
+  <script src="data/unit2_motherland.js"></script>
+  <script src="data/unit3_worlds_view.js"></script>
+  <script src="data/unit4_language_lit.js"></script>
+  <script src="data/unit5_science_tech.js"></script>
+  <script src="data/unit6_sports_ent.js"></script>
+  <script src="data/unit7_logical_reasoning.js"></script>
+  <script src="data/unit8_life_skills_tests.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
